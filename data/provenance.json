@@ -1,0 +1,60 @@
+{
+ "built": "2026-12-08 10:10",
+ "model": "InstaDeepAI/nucleotide-transformer-v2-50m-multi-species",
+ "genome": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.2bit",
+ "promoters": {
+  "source": "https://raw.githubusercontent.com/ML-Bioinfo-CEITEC/genomic_benchmarks/605d8539830e16c85abe7826990958303ffc5e1c/datasets/human_nontata_promoters",
+  "n": 36131,
+  "counts": {
+   "test|0": 4119,
+   "test|1": 4915,
+   "train|0": 12355,
+   "train|1": 14742
+  }
+ },
+ "zenodo_check": "300/300",
+ "variants": {
+  "source": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar.vcf.gz",
+  "clinvar_file_date": "2026-11-29",
+  "n": 1000,
+  "counts": {
+   "intronic|0": 100,
+   "intronic|1": 100,
+   "missense|0": 100,
+   "missense|1": 100,
+   "splice|0": 100,
+   "splice|1": 100,
+   "synonymous|0": 100,
+   "synonymous|1": 100,
+   "utr|0": 100,
+   "utr|1": 100
+  }
+ },
+ "self_test": {
+  "lab0_gc_auroc": 0.796,
+  "lab1_probe_auroc": 0.915,
+  "lab1_few_labels": {
+   "50": {
+    "GC content": 0.796,
+    "NT probe": 0.812
+   },
+   "500": {
+    "GC content": 0.796,
+    "NT probe": 0.867
+   }
+  },
+  "lab2_llr_auroc_by_class": {
+   "intronic": 0.529,
+   "missense": 0.58,
+   "splice": 0.47,
+   "synonymous": 0.396,
+   "utr": 0.512
+  },
+  "lab2_llr_auroc_pooled": 0.495,
+  "lab3_baselines": {
+   "GC content": 0.796,
+   "6-mer counts": 0.889,
+   "NT probe": 0.915
+  }
+ }
+}
