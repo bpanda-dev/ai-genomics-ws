@@ -1,5 +1,8 @@
 """Helper functions for the AI-Native Genomics workshop.
-The lab notebook downloads it and calls these functions, so the notebook itself only shows the few lines that matter for each idea.
+
+Participants do not need to read this file. The lab notebook downloads it and calls these
+functions, so the notebook itself only shows the few lines that matter for each idea.
+Instructors: everything here mirrors the original lab code, just moved out of sight.
 """
 import os
 import urllib.request
